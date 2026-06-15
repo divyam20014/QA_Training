@@ -1,0 +1,6 @@
+{
+  "name": "Software Testing Mastery",
+  "description": "An all-in-one learning platform with 10 modules, interactive BVA calculator, bug lifecycle simulators, automated test runners, and an AI Mock Interviewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
